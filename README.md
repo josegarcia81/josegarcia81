@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @josegarcia81
 - 👀 I’m interested in learning.
-- 🌱 I’m currently learning Web Aplication Development.
+- 🌱 I’m currently learning Python Intermediate Level on FPDRioja.
 - 💞️ I’m looking to collaborate on whatever.
 - 📫 How to reach me txema.garcia.conde@gmail.con
 - 😄 Pronouns: Txema
