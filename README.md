@@ -1,12 +1,26 @@
-- 👋 Hi, I’m @josegarcia81
-- 👀 I’m interested in learning.
-- 🌱 I’m currently learning Python Intermediate Level on FPDRioja.
-- 💞️ I’m looking to collaborate on whatever.
-- 📫 How to reach me txema.garcia.conde@gmail.con
-- 😄 Pronouns: Txema
-- ⚡ Fun fact: ...
+# 👋 Hola, soy Txema García Conde
 
-<!---
-josegarcia81/josegarcia81 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Soy desarrollador de software con formación superior en Desarrollo de Aplicaciones Web (DAW).
+
+## 🚀 Sobre mí
+
+- 🎓 FP Superior en Desarrollo de Aplicaciones Web (DAW).
+- 🐍 Actualmente curso una especialización en Python mediante estudios reglados en un instituto.
+- 🤝 Me interesa colaborar en proyectos open source y tecnológicos.
+- 🎯 Busco seguir creciendo como desarrollador y participar en equipos reales.
+
+## 🛠️ Tecnologías e intereses
+
+- Desarrollo web
+- Python
+- Automatización
+- Aprendizaje continuo
+
+## 📫 Contacto
+
+- **Email:** txema.garcia.conde@gmail.com
+- **GitHub:** [@josegarcia81](https://github.com/josegarcia81)
+
+---
+
+Siempre abierto a aprender, colaborar y afrontar nuevos retos.
